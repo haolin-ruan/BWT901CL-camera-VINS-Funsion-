@@ -50,6 +50,7 @@ source ~/ros2_ws/install/setup.bash
 
 BWT901CL 是一款基于 [MEMS](https://baike.baidu.com/item/MEMS) 技术的三维运动姿态测量系统，包含三轴陀螺仪、三轴加速度计和三轴电子罗盘等运动传感器，能够以 200 Hz 的频率稳定发送数据。
 ![camera](images/相机图片.jpg)
+
 单目相机为200万像素单目无畸变AI视觉摄像头机械臂USB免驱1080P相机模块
 ![[Pasted image 20260803155945.png|319]]![[Pasted image 20260803155921.png|279]]
 硬件通过3D打印结构固定，3D结构文件在项目源码structure内可打开做为外参标定的参考，后期通过kaliber进行标定，以下是结构的模型图。
