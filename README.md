@@ -33,7 +33,7 @@
 
 ```bash
 cd ~/ros2_ws/src
-git clone <项目仓库地址>
+git clone https://github.com/haolin-ruan/BWT901CL-camera-VINS-Funsion-.git
 cd ..
 colcon build --symlink-install
 source ~/ros2_ws/install/setup.bash
