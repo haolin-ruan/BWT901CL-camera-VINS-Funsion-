@@ -112,7 +112,12 @@ stdbuf -oL -eL ros2 run vins vins_node /home/ruanhaolin/ros2_ws/src/VINS-Fusion-
 ```
 
 也可以提前录制传感器数据为 rosbag。启动算法后，再播放数据包：
-
+```bash
+ros2 bag record \
+/cam0/image_raw \
+/cam0/camera_info \
+/imu \
+```
 ```bash
 ros2 bag play <rosbag路径>
 ```
