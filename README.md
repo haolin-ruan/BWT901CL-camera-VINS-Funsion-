@@ -132,7 +132,7 @@ ros2 bag play /home/ruanhaolin/vins_bags/vins_20260803_143040
 ```
 
 ![长距离轨迹精度演示](images/8月3日(1).gif)
-![[8月3日 (1) 1.gif]](images/8月3日(2).gif)
+![8月3日 (1) 1.gif](images/8月3日(2).gif)
 ## 4. 致谢
 
 感谢以下开源项目及其贡献者：
