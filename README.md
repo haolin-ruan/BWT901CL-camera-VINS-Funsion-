@@ -106,6 +106,10 @@ rviz2 -d "/home/ruanhaolin/ros2_ws/src/VINS-function.rviz"
 ```bash
 ros2 run vins vins_node /home/ruanhaolin/ros2_ws/src/VINS-Fusion-ROS2-Humble/config/my_mono_imu_config/my_mono_imu_config.yaml
 ```
+带日志
+```bash
+stdbuf -oL -eL ros2 run vins vins_node /home/ruanhaolin/ros2_ws/src/VINS-Fusion-ROS2-Humble/config/my_mono_imu_config/my_mono_imu_config.yaml 2>&1 | tee ~/vins.log
+```
 
 也可以提前录制传感器数据为 rosbag。启动算法后，再播放数据包：
 
