@@ -131,8 +131,8 @@ ros2 run vins vins_node /home/ruanhaolin/ros2_ws/src/VINS-Fusion-ROS2-Humble/con
 ros2 bag play /home/ruanhaolin/vins_bags/vins_20260803_143040
 ```
 
-![长距离轨迹](images/8月3日 (1).gif)
-![8月3](images/8月3日 (2).gif)
+![长距离轨迹](images/走路轨迹1.gif)
+![8月3](images/走路轨迹2.gif)
 ## 4. 致谢
 
 感谢以下开源项目及其贡献者：
