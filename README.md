@@ -54,10 +54,10 @@ BWT901CL 是一款基于 [MEMS](https://baike.baidu.com/item/MEMS) 技术的三�
 
 单目相机为200万像素单目无畸变AI视觉摄像头机械臂USB免驱1080P相机模块
 
-![cameraz](images/结构正面.png) ![[cameral](images/结构侧面.png)
+![cameraz](images/结构正面.png)  ![cameral](images/结构侧面.png)
 
 硬件通过3D打印结构固定，3D结构文件在项目源码structure内可打开做为外参标定的参考，后期通过kaliber进行标定，以下是结构的模型图。
-![[cameral](images/建模固定结构图片.png)
+![cameral](images/建模固定结构图片.png)
 
 VINS-Fusion 对传感器数据质量要求较高，使用前请注意：
 
@@ -131,8 +131,8 @@ ros2 run vins vins_node /home/ruanhaolin/ros2_ws/src/VINS-Fusion-ROS2-Humble/con
 ros2 bag play /home/ruanhaolin/vins_bags/vins_20260803_143040
 ```
 
-![长距离轨迹精度演示](../8月3日%20%282%29%201.gif)
-![[8月3日 (1) 1.gif]]
+![长距离轨迹精度演示](images/8月3日(1))
+![[8月3日 (1) 1.gif]](images/8月3日(2))
 ## 4. 致谢
 
 感谢以下开源项目及其贡献者：
