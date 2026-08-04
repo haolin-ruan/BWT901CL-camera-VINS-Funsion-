@@ -8,7 +8,7 @@
 
 ![项目演示：7 月 31 日](images/7月31日.gif)
 
-![项目演示：8 月 3 日](../8月3日.gif)
+![项目演示：8 月 3 日](images/8月3日.gif)
 
 ## 使用的开源项目
 
@@ -46,7 +46,7 @@ source ~/ros2_ws/install/setup.bash
 - 维特智能 BWT901CL IMU
 - 单目无畸变AI视觉相机
 
-![BWT901CL IMU](../Pasted%20image%2020260731160116.png)
+![BWT901CL IMU](images/IMU图片.png)
 
 BWT901CL 是一款基于 [MEMS](https://baike.baidu.com/item/MEMS) 技术的三维运动姿态测量系统，包含三轴陀螺仪、三轴加速度计和三轴电子罗盘等运动传感器，能够以 200 Hz 的频率稳定发送数据。
 ![[eb786b1305d35cbe853d1c09549311ad.jpg]]
