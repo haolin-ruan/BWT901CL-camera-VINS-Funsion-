@@ -1,0 +1,93 @@
+witmotion:
+  ros__parameters:
+    # 串口设置
+    port: ttyUSB0
+    baud_rate: 115200
+    polling_interval: 10
+    timeout_ms: 500
+    restart_service_name: /restart_imu
+
+    # IMU消息
+    imu_publisher:
+      topic_name: /imu0
+      frame_id: imu_link
+
+      # 不使用传感器四元数
+      use_native_orientation: false
+
+      measurements:
+        # 三轴线加速度
+        acceleration:
+          enabled: true
+          covariance:
+            [0.0088, 0.0, 0.0,
+             0.0, 0.0550, 0.0,
+             0.0, 0.0, 0.0267]
+
+        # 三轴角速度
+        angular_velocity:
+          enabled: true
+          covariance:
+            [0.1199, 0.0, 0.0,
+             0.0, 0.5753, 0.0,
+             0.0, 0.0, 0.0267]
+
+        # 不发布姿态
+        orientation:
+          enabled: false
+          covariance:
+            [-1.0, 0.0, 0.0,
+              0.0, 0.0, 0.0,
+              0.0, 0.0, 0.0]
+
+    temperature_publisher:
+      enabled: false
+      topic_name: /temperature
+      frame_id: imu_link
+      from_message: acceleration
+      variance: 0.0
+      coefficient: 1.0
+      addition: 0.0
+
+    magnetometer_publisher:
+      enabled: false
+      topic_name: /magnetometer
+      frame_id: imu_link
+      coefficient: 0.00000001
+      addition: 0.0
+      covariance:
+        [0.0, 0.0, 0.0,
+         0.0, 0.0, 0.0,
+         0.0, 0.0, 0.0]
+
+    barometer_publisher:
+      enabled: false
+      topic_name: /barometer
+      frame_id: imu_link
+      variance: 0.0
+      coefficient: 1.0
+      addition: 0.0
+
+    altimeter_publisher:
+      enabled: false
+      topic_name: /altitude
+      coefficient: 1.0
+      addition: 0.0
+
+    orientation_publisher:
+      enabled: false
+      topic_name: /orientation
+
+    gps_publisher:
+      enabled: false
+      navsat_fix_frame_id: world
+      navsat_fix_topic_name: /gps
+      navsat_altitude_topic_name: /gps_altitude
+      navsat_satellites_topic_name: /gps_satellites
+      navsat_variance_topic_name: /gps_variance
+      ground_speed_topic_name: /gps_ground_speed
+
+    rtc_publisher:
+      enabled: false
+      topic_name: /witmotion_clock
+      presync: false
