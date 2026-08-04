@@ -104,11 +104,7 @@ rviz2 -d "/home/ruanhaolin/ros2_ws/src/VINS-function.rviz"
 以下路径为作者的本地路径，请根据实际目录修改：
 
 ```bash
-ros2 run vins vins_node /home/ruanhaolin/ros2_ws/src/VINS-Fusion-ROS2-Humble/config/my_mono_imu_config/my_mono_imu_config.yaml
-```
-带日志
-```bash
-stdbuf -oL -eL ros2 run vins vins_node /home/ruanhaolin/ros2_ws/src/VINS-Fusion-ROS2-Humble/config/my_mono_imu_config/my_mono_imu_config.yaml 2>&1 | tee ~/vins.log
+ros2 launch vins mono_imu_vins.launch.py
 ```
 
 也可以提前录制传感器数据为 rosbag。启动算法后，再播放数据包：
